@@ -1,0 +1,317 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: sans-serif;
+}
+
+img{
+    width: 100%;
+}
+.common-btn{
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color:white;
+    background-color: blue;
+    border:none;
+    border-radius: 5px;;
+}
+
+.common-outline-btn{
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color:blue;
+    background-color: white;
+    border:1px solid blue;
+    border-radius: 5px;;
+}
+.container{
+    width: 1280px;
+    margin: auto;
+}
+
+/*  Nav ber Start*/
+.navber{
+    display:flex;
+    justify-content: space-between;
+    padding: 20px 0px;;
+    align-items: center;
+}
+
+
+.navber ul {
+    list-style: none;
+    display:flex;
+    gap:30px;
+    color:#454545;
+    font-weight: 550;
+}
+
+/*  Nav ber End*/
+
+/* Hero Start */
+.connect{
+    font-style: italic;
+}
+
+.hero{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: radial-gradient(farthest-side at 100% 10%, transparent 50%,  rgba(0,0,0,.15) 60%,  rgba(0,0,0,.5) 75%, black 100%), url("./images/banner.jpg");
+    height: 70vh;
+    color:white;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 60px;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.hero-top>h2{
+    font-size: 70px;
+    text-align: center;
+
+}
+
+.hero-top>p{
+    text-align: center;
+    font-size: clamp(14px, 3vw, 3rem); 
+
+}
+
+.hero>button{
+    padding: 18px 50px;
+    font-size: 20px;
+}
+
+/* Hero End */
+
+/* Meet the Speaker Start */
+
+.meet-the-speaker h2{
+    text-align:center;
+    font-size: 50px;
+    margin-bottom: 60px;
+}
+
+.article-parent{
+    display:grid;
+    grid-template-columns: repeat(2, auto);
+    gap:20px;
+
+}
+
+.artcl-cart{
+    border: 1px solid #e4e4e4;
+    border-radius: 15px;
+    background-image: cover;
+    overflow:hidden;
+    
+}
+
+.speaker-info {
+    padding: 15px;
+}
+
+.speaker-info p{
+    padding: 7px;
+}
+
+.speaker-info p:nth-child(1){
+    color:blue;
+}
+
+.speaker-info p:nth-child(2){
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.speaker-info p:nth-child(3){
+    color:#454545;
+}
+
+/* Meet the Speaker End */
+
+/* Secure Your Spot Start */
+.price-card-parent{
+    display:flex;
+    justify-content: space-between;
+    margin: 60px auto;
+    flex-direction: column;
+}
+
+.price-card-parent>h2{
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 15px;
+
+}
+
+.price-card-parent>p{
+    font-size: 16px;
+    text-align: center;
+    color:#454545;
+    margin-bottom: 40px;
+
+}
+.price-card-sub-parent{
+    display:flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.price-card{
+    flex: 1;
+    border: 1px solid #e4e4e4;
+    border-radius: 15px;
+    padding: 40px;
+}
+
+ul li::marker{
+    color: blue;
+}
+.price-card ul{
+    padding-left: 20px;
+    line-height: 30px;
+    margin-top: 20px;
+    margin-bottom: 30px;;
+}
+
+.price-card p{
+    margin-bottom: 8px;
+}
+.price-card p:nth-child(1){
+    color:#454545;
+}
+
+.price-card p:nth-child(2){
+    font-size:60px;
+    font-weight: bold;
+}
+
+.price-card p:nth-child(3){
+    color:#454545;
+    margin-bottom: 30px;;
+}
+
+.sys-button{
+    display:flex;
+    justify-content: center;
+}
+
+.sys-button>button{
+    width: 100%;
+}
+.price-card-sub-parent .price-card:nth-child(2){
+    background-color: #0D1B2A;
+    color:white;
+}
+.price-card-sub-parent .price-card:nth-child(2)>p:nth-child(1){
+    color:#8CBCF2;
+}
+.price-card-sub-parent .price-card:nth-child(2)>p:nth-child(3){
+    color:#788088;
+}
+.price-card-sub-parent .price-card:nth-child(2) .sys-button>button{
+    background-color: blue;
+    color:white;
+}
+.price-card-sub-parent .price-card:nth-child(3){
+    background-color: #F8F9FB;
+    color:black;
+}
+.price-card-sub-parent .price-card:nth-child(2)>p:nth-child(1){
+    color:#8CBCF2;
+}
+.price-card-sub-parent .price-card:nth-child(3)>p:nth-child(3){
+    color:#788088;
+}
+.price-card-sub-parent .price-card:nth-child(3) .sys-button>button{
+    background-color: transparent;
+    color:black;
+    border: 1px solid black;
+}
+
+/* Secure Your Spot "End */
+
+/* Footer Start */
+.foot{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0D1B2A;
+    color:white;
+
+}
+.foot-sub-parent{
+    display: flex;
+    justify-content: space-between;
+    color:white;
+}  
+
+.foot-flex{
+    flex:1;
+    margin: 40px;
+    border-right: 1px solid #315882;
+}
+
+.foot-flex:last-child{
+    border-right:none;
+}
+
+.copyright>p{
+    display: block;
+    border-top: 1px solid #315882;
+    font-size:12px;
+    text-align:center;
+    margin: 20px auto;
+    width: 80vh;
+    padding-top:20px;
+}
+
+.foot-flex{
+    display: flex;
+    flex-direction: column;
+    line-height: 40px;
+}
+
+.foot-flex:nth-child(2) p:nth-child(2){
+   
+    line-height: 25px;
+    margin-bottom: 15px;
+}
+
+.foot-flex:nth-child(2) b{
+    line-height: 25px;
+}
+
+.social a{
+    text-decoration: none;
+    color:white;
+}
+input{
+    width:100%;
+    padding: 4px;
+    border-radius: 4px;
+
+}
+textarea{
+    display: block;
+    width:100%;
+    padding: 4px;
+    border-radius: 4px;
+    margin-bottom: 30px;
+}
+
+
+.input-form>p{
+    display: inline-block;
+}
+
+
+
+/* Footer Ent */
